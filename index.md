@@ -79,7 +79,7 @@ description: Explore James E. Stine and the UNL VLSI research group's open-sourc
   <div>
     <p class="vlsi-affiliation"><img src="nebraska-n.jpg" width="32" alt=""> University of Nebraska–Lincoln</p>
     <h2 id="vlsi-intro-title">Open-source tools and libraries for chip design</h2>
-    <p>I'm James E. Stine, department chair and Jim and Gail Anderson Professor of Engineering in Electrical and Computer Engineering. My VLSI research group builds open-source tools and standard-cell libraries and studies computer architecture, arithmetic, and memory design.</p>
+    <p>I'm James E. Stine, department chair and Jim and Gail Anderson Professor of Engineering in Electrical and Computer Engineering at the University of Nebraska-Lincoln. My VLSI research group builds open-source tools and standard-cell libraries and studies computer architecture, arithmetic, and memory design.</p>
     <p><strong>We bring more than 30 years of experience developing standard-cell libraries.</strong> We welcome collaborations on specialized chips with demanding timing, power, or reliability requirements. We can help you select or adapt cells, characterize them for your operating conditions, and check that the library works in your design flow.</p>
     <div class="vlsi-actions">
       <a class="vlsi-button vlsi-primary" href="https://github.com/stineje">Explore my GitHub (@stineje)</a>
