@@ -66,7 +66,6 @@ description: Explore James E. Stine and the UNL VLSI research group's open-sourc
 }
 .vlsi-card h3 { margin: 0 0 .55em; font-size: 1.3em; }
 .vlsi-card > a { margin-top: auto; font-weight: 700; }
-.vlsi-catalog { max-width: 75ch; }
 .vlsi-catalog h2 { margin-top: 1.5em; }
 .vlsi-catalog li { margin-bottom: .4em; }
 @media (max-width: 767px) {
