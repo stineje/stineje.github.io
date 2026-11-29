@@ -8,6 +8,34 @@ tagline: Open-sourcing Tools for VLSI
 description: University of Nebraska-Lincoln VLSI Computer Architecture Research
 
 ---
+<style>
+.container {
+    width: 94% !important;
+    max-width: 1400px !important;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+.content {
+    width: auto !important;
+    max-width: none !important;
+}
+
+.row {
+    margin-left: 0 !important;
+}
+
+.span12 {
+    width: 100% !important;
+    margin-left: 0 !important;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+</style>
 
 <img src="nebraska-n.jpg" width="150"/>
 
