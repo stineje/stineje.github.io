@@ -26,7 +26,7 @@ img {
 
 ## Build, teach, and research with open-source silicon
 
-I'm James E. Stine. Our VLSI research group at the University of Nebraska–Lincoln develops open-source tools, standard-cell libraries, and design resources that help researchers, engineers, and students design chips and learn how they work. Our research spans computer architecture, computer arithmetic, memory architectures, and electronic design automation (EDA).
+I'm James E. Stine. Our VLSI research group at the University of Nebraska–Lincoln develops open-source tools, standard-cell libraries, and design resources that help researchers, engineers, and students design chips and learn how they work. Our research spans computer architecture, computer arithmetic, memory architectures, and electronic design automation (EDA). We bring more than 30 years of experience creating standard-cell libraries and are interested in working with teams whose chips have specialized design requirements.
 
 **Explore my projects on [GitHub (@stineje)](https://github.com/stineje).** Browse the source code, star repositories you find useful, and share feedback or report issues on the projects you use.
 
@@ -48,6 +48,13 @@ I'm James E. Stine. Our VLSI research group at the University of Nebraska–Linc
 
 ### Standard-cell libraries
 
+For a specialized chip, the standard-cell library shapes what you can achieve in power, performance, and area. A design that must operate at low voltage, meet tight timing targets, or tolerate radiation may need cells chosen, adapted, or developed for those requirements. We're interested in working with teams to make those choices early and verify that the library works in their design flow.
+
+- **Choose a starting point.** Review the target process, operating conditions, and design goals. Identify which existing cells fit and where a specialized cell or library extension would help.
+- **Design and verify the cells.** Check that layouts meet process design rules (DRC) and match their schematics (LVS). Extract parasitics so characterization reflects the effects of the physical layout.
+- **Characterize for the intended conditions.** Measure timing and power across the relevant process, voltage, and temperature corners. Use those results to build or review Liberty models.
+- **Test the library in a representative design.** Check that the logical, timing, and physical views agree and that the cells behave as expected through synthesis, place and route, and timing analysis.
+
 - **SKY130** — [12-track](https://foss-eda-tools.googlesource.com/skywater-pdk/libs/sky130_osu_sc_t12), [15-track](https://foss-eda-tools.googlesource.com/skywater-pdk/libs/sky130_osu_sc_t15), and [18-track](https://foss-eda-tools.googlesource.com/skywater-pdk/libs/sky130_osu_sc_t18) libraries, plus a [radiation-hardened-by-design library](https://github.com/stineje/sky130RHBDLib).
 - **GF180MCU** — Browse the [library repository](https://github.com/stineje/globalfoundries-pdk-libs-gf180mcu_osu_sc) or go directly to the [12-track](https://github.com/stineje/globalfoundries-pdk-libs-gf180mcu_osu_sc/tree/main/gf180mcu_osu_sc_gp12t3v3) and [9-track](https://github.com/stineje/globalfoundries-pdk-libs-gf180mcu_osu_sc/tree/main/gf180mcu_osu_sc_gp9t3v3) libraries.
 - **Earlier library projects** — [MOSIS SCMOS](https://github.com/stineje/MOSIS_SCMOS) and [FreePDK45](https://github.com/stineje/FreePDK_SRC), a project for the Semiconductor Research Corporation (SRC).
@@ -61,3 +68,5 @@ Our work builds on efforts to make chip design more accessible, including the op
 ## Work with us
 
 Using these tools in a class, a research project, or a chip design? We'd like to hear how you're using them. [Email our group](mailto:jstine3@unl.edu) to share feedback, suggest improvements, or discuss a collaboration.
+
+Planning a specialized design? [Tell us about your project](mailto:jstine3@unl.edu). The target process, operating conditions, and any timing, power, area, or reliability constraints are a good starting point.
